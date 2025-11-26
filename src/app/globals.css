@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 40% 8%;
+    --foreground: 0 0% 98%;
+    --card: 220 35% 12%;
+    --card-foreground: 0 0% 98%;
+    --popover: 220 35% 12%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 195 100% 50%;
+    --primary-foreground: 220 40% 8%;
+    --secondary: 0 0% 25%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 220 20% 20%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 195 100% 50%;
+    --accent-foreground: 220 40% 8%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 20% 25%;
+    --input: 220 20% 20%;
+    --ring: 195 100% 50%;
+    --radius: 0.5rem;
+    --neon-blue: 195 100% 50%;
+    --dark-blue: 220 40% 8%;
+    --metallic-gray: 0 0% 25%;
+  }
+
+  .dark {
+    --background: 220 40% 8%;
+    --foreground: 0 0% 98%;
+    --card: 220 35% 12%;
+    --card-foreground: 0 0% 98%;
+    --popover: 220 35% 12%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 195 100% 50%;
+    --primary-foreground: 220 40% 8%;
+    --secondary: 0 0% 25%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 220 20% 20%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 195 100% 50%;
+    --accent-foreground: 220 40% 8%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 20% 25%;
+    --input: 220 20% 20%;
+    --ring: 195 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.neon-glow {
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+.neon-glow-strong {
+  box-shadow: 0 0 30px rgba(0, 217, 255, 0.8), 0 0 60px rgba(0, 217, 255, 0.4);
+}
